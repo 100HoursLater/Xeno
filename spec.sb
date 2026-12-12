@@ -1,21 +1,21 @@
 // @strict | this is where it must sit
 
-import "package name here" // e.g std
+import "std" // e.g std
 
 // paradigm(s)
 
 // OOP (Object Oriented Programming):
 
-class /*Identifer*/:
+class MyClass:
  // do something
 
 end 
 
-namesp /*Identifer*/:
+namesp MyNamespace:
  // do something
 end
 
-object /*Identifer*/:
+object MyObject:
  // do something
 
 end
@@ -23,13 +23,13 @@ end
 // Procedural
 
 // named function
-def /*Identifer*/():
+def MyFunction():
  // do something
 end
 
 // instance method
 
-/*Identifier*/():
+instMethod():
  // do something
 end
 
@@ -45,7 +45,7 @@ x = 1 // Int32
 y = 1.0 // float32
 l = "" // string
 m = true // boolean (default: true (the default value is based on whether the boolean variable is initlized as true or false))
-o = '' // char (no characters, or one character is acceptable (> 1 : err)
+o = '' // char (no characters, or one character is acceptable (> 1 : err))
 
 // operators
 
@@ -64,10 +64,10 @@ or // Logical OR
 % // modulo 
 ! // prefix: negate, infix: nothing, suffix: nothing
 
-// @strict operators (this is an extension, not a replacement, there must be an @strict modifier at the top of the file for bitor, bitand and ; to work or apply):
-bitor // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: Bitwise OR
-bitand // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: Bitwise AND
-; // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: statement terminator
+//  operators (this is an extension, not a replacement, there must be an  modifier at the top of the file for bitor, bitand and ; to work or apply):
+// bitor // THIS ONLY APPLIES WITH THE  TOP LEVEL MODIFIER: Bitwise OR
+// bitand // THIS ONLY APPLIES WITH THE  TOP LEVEL MODIFIER: Bitwise AND
+// ; // THIS ONLY APPLIES WITH THE  TOP LEVEL MODIFIER: statement terminator
 // <----------------------------------------------------->
 
 
@@ -145,8 +145,8 @@ os // operating system lib
 compression // file compression lib
 
 // top level annotators (these go at the top of the file only)
-@strict // this means that loose typing isn't allowed any more, var and const must go behind variables and there must be a semicolon on the end of statements, bitor and bitand can be used now only with this tag
-@hook_up(</*Xeno file*/> to </*pyth/ruby file*/>)
+// this means that loose typing isn't allowed any more, var and const must go behind variables and there must be a semicolon on the end of statements, bitor and bitand can be used now only with this tag
+// @hook_up(</*Xeno file*/> to </*pyth/ruby file*/>)
 
 
 
