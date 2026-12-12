@@ -4,6 +4,10 @@ import "std" // e.g std
 
 // paradigm(s)
 
+// Hello, World!
+
+print("Hello, World!")
+
 // OOP (Object Oriented Programming):
 
 class MyClass:
