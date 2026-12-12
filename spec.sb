@@ -1,0 +1,157 @@
+// @strict | this is where it must sit
+
+import "package name here" // e.g std
+
+// paradigm(s)
+
+// OOP (Object Oriented Programming):
+
+class /*Identifer*/:
+ // do something
+
+end 
+
+namesp /*Identifer*/:
+ // do something
+end
+
+object /*Identifer*/:
+ // do something
+
+end
+
+// Procedural
+
+// named function
+def /*Identifer*/():
+ // do something
+end
+
+// instance method
+
+/*Identifier*/():
+ // do something
+end
+
+// anonymous function
+(): 
+ // do something
+end
+
+
+// variables 
+
+x = 1 // Int32
+y = 1.0 // float32
+l = "" // string
+m = true // boolean (default: true (the default value is based on whether the boolean variable is initlized as true or false))
+o = '' // char (no characters, or one character is acceptable (> 1 : err)
+
+// operators
+
+= // assigment
+== // comparison
++ // addition (side: concat)
+- // subtraction (side: subcat)
+/ // division
+* // multiply
+and // Logical AND
+or // Logical OR
+> // more than
+< // less than
+>= // more than eqauls
+<= // less than equals 
+% // modulo 
+! // prefix: negate, infix: nothing, suffix: nothing
+
+// @strict operators (this is an extension, not a replacement, there must be an @strict modifier at the top of the file for bitor, bitand and ; to work or apply):
+bitor // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: Bitwise OR
+bitand // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: Bitwise AND
+; // THIS ONLY APPLIES WITH THE @strict TOP LEVEL MODIFIER: statement terminator
+// <----------------------------------------------------->
+
+
+// control flow
+
+// if/elif/else
+
+if (/*expression*/):
+ // do something
+end elif (/*expression*/):
+ // do something
+end else: 
+ // do something
+end
+
+// switch
+
+switch(/*expression*/):
+
+    case /*constant expression*/:
+     /*do something*/
+    end
+
+
+    default:
+     /* do something*/
+    end
+end
+
+// for loop
+
+for i, i in range(1, 100):
+ // do something
+end
+
+// for each loop
+
+foreach /*[array_type].members*/:
+ // do something
+end
+
+// asking a question
+
+n = 5.even? // bool predicate, false
+h = [1,2,3].includes(2)? // true
+d = "Xeno".startsWith('X')? // true
+
+// (the above example is at init time, I will now show what it looks like after init time and with literals)
+// after init time
+
+n.even? // false
+h.includes(2)? // true
+d.startsWith('X')? // true
+
+// literals
+
+5.even? // false
+[1,2,3].includes(2)? // true
+"Xeno".startsWith('X') // true
+
+
+// arrays
+
+o = [/*stuff to array-ify*/] // array
+
+// object
+
+k = {/*stuff to object-ify*/} // object
+
+// when one imports std they get
+
+math // math lib
+ai // ai lib
+os // operating system lib
+compression // file compression lib
+
+// top level annotators (these go at the top of the file only)
+@strict // this means that loose typing isn't allowed any more, var and const must go behind variables and there must be a semicolon on the end of statements, bitor and bitand can be used now only with this tag
+@hook_up(</*Xeno file*/> to </*pyth/ruby file*/>)
+
+
+
+
+
+
+
+
